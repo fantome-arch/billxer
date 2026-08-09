@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Billxer",
+    "slug": "billxer",
+    "scheme": "billxer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.billxer"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F172A",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.billxer",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-web-browser",
+      "expo-status-bar",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0F172A",
+          "image": "./assets/logo-transparent.png",
+          "imageWidth": 120,
+          "dark": {
+            "image": "./assets/logo-transparent.png",
+            "backgroundColor": "#0F172A"
+          }
+        }
+      ],
+      "@react-native-google-signin/google-signin",
+      "expo-sharing",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#10B981"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a88d5865-964e-418e-8fa0-0541d6220b2c"
+      }
+    }
+  }
+}
